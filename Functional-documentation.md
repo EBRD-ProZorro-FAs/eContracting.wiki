@@ -1,0 +1,1 @@
+[Business process and workflow for e-Contracting in ProZorro](https://github.com/EBRD-ProZorro-FAs/eContracting/blob/main/documentation/functional/Business-process-and-workflow-for-e-Contracting-in-ProZorro.pdf)
