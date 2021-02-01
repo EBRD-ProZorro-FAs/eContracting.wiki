@@ -29,6 +29,7 @@ Each contract consist of legal document and digital document with contract param
 
 # Additional Information
 
- - GitHub repository: https://github.com/EBRD-ProZorro-FAs/eContracting
- - Detailed case study:
- - Other websites: https://quintagroup.com/services/e-procurement/e-contracting
+* [GitHub repository](https://github.com/EBRD-ProZorro-FAs/eContracting)
+* [Detailed case study]()
+* [Other websites](https://quintagroup.com/services/e-procurement/e-contracting)
+* [Summary Case Study presentation](https://github.com/EBRD-ProZorro-FAs/eContracting/wiki/Summary-Case-Study)
