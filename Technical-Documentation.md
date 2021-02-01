@@ -1,2 +1,2 @@
-[ProZorro API docs: eContracting](https://prozorro-api-docs.readthedocs.io/en/master/tendering/tutorial.html#e-contracting)
-[e-Contracting solution: Report from development](https://github.com/EBRD-ProZorro-FAs/eContracting/blob/main/documentation/technical/e-Contracting-solution-Report-from-development.pdf)
+* [ProZorro API docs: eContracting](https://prozorro-api-docs.readthedocs.io/en/master/tendering/tutorial.html#e-contracting)
+* [e-Contracting solution: Report from development](https://github.com/EBRD-ProZorro-FAs/eContracting/blob/main/documentation/technical/e-Contracting-solution-Report-from-development.pdf)
