@@ -1,1 +1,0 @@
-[Summary Case Study: Assistance with piloting Framework Agreements (C43067). eContracting](https://github.com/EBRD-ProZorro-FAs/eContracting/blob/main/documentation/SUMMARY_CASE_STUDY_Assistance_with_piloting_Framework_Agreements-ProZorro_system_e-Contracting_C43067rev2_May%202020.pptx?raw=true)
